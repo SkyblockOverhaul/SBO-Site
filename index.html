@@ -1,13 +1,317 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Skyblock Overhaul</title>
-	</head>
-	<body>
-		<div id="root"></div>
-		<script type="module" src="/src/main.jsx"></script>
-	</body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyblockOverhaul – Diana event mod for Hypixel SkyBlock</title>
+<meta name="description" content="Fabric mod for Hypixel SkyBlock's Diana event: burrow guesses from the spade trail, waypoints, warps, loot trackers, rare mob alerts and a party finder.">
+<link rel="canonical" href="https://skyblockoverhaul.com/">
+<meta name="theme-color" content="#061719">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SkyblockOverhaul">
+<meta property="og:title" content="SkyblockOverhaul – Diana event mod for Hypixel SkyBlock">
+<meta property="og:description" content="Burrow guesses from the spade trail, waypoints, warps, loot trackers, rare mob alerts and a party finder. Free Fabric mod for Hypixel SkyBlock.">
+<meta property="og:url" content="https://skyblockoverhaul.com/">
+<meta property="og:image" content="https://skyblockoverhaul.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SkyblockOverhaul logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SkyblockOverhaul – Diana event mod for Hypixel SkyBlock">
+<meta name="twitter:description" content="Burrow guesses from the spade trail, waypoints, warps, loot trackers, rare mob alerts and a party finder. Free Fabric mod for Hypixel SkyBlock.">
+<meta name="twitter:image" content="https://skyblockoverhaul.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;600;700&family=Saira+Semi+Expanded:wght@600;700&display=swap">
+<link rel="dns-prefetch" href="https://api.github.com">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/src/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://skyblockoverhaul.com/#website",
+      "name": "SkyblockOverhaul",
+      "alternateName": "SBO",
+      "url": "https://skyblockoverhaul.com/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://skyblockoverhaul.com/#org",
+      "name": "SkyblockOverhaul",
+      "url": "https://skyblockoverhaul.com/",
+      "logo": "https://skyblockoverhaul.com/mark-512.png",
+      "email": "skyblockoverhaul@gmail.com",
+      "sameAs": [
+        "https://github.com/SkyblockOverhaul",
+        "https://modrinth.com/mod/skyblock-overhaul",
+        "https://discord.gg/QvM6b9jsJD",
+        "https://ko-fi.com/skyblock_overhaul",
+        "https://www.patreon.com/Skyblock_Overhaul"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "SkyblockOverhaul (SBO)",
+      "url": "https://skyblockoverhaul.com/",
+      "description": "Fabric mod for Hypixel SkyBlock's Diana event with burrow guesses, waypoints, warps, loot trackers, rare mob alerts and a party finder.",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Minecraft mod",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareRequirements": "Minecraft 26.2 or 26.3, Fabric Loader, Fabric API, Fabric Language Kotlin",
+      "downloadUrl": "https://modrinth.com/mod/skyblock-overhaul",
+      "license": "Apache-2.0",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://skyblockoverhaul.com/#org" },
+      "codeRepository": "https://github.com/SkyblockOverhaul/SBO"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="#top">
+      <img class="brand__mark" src="/mark-96.png" width="32" height="32" alt="">
+      <span class="brand__name">SkyblockOverhaul</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__menu" id="nav-menu">
+        <li><a class="nav__link" href="#mod">The mod</a></li>
+        <li><a class="nav__link" href="#team">Team</a></li>
+        <li><a class="nav__link" href="#source">Open source</a></li>
+        <li><a class="nav__link" href="#support">Support</a></li>
+        <li class="nav__menu-cta"><a class="btn btn--primary" href="https://modrinth.com/mod/skyblock-overhaul">Download</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm site-header__cta" href="https://modrinth.com/mod/skyblock-overhaul">Download</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+      <span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" id="top" aria-labelledby="hero-title" tabindex="-1">
+    <div class="wrap">
+      <div class="hero__text">
+        <h1 class="hero__title" id="hero-title">The Diana event mod for Hypixel SkyBlock</h1>
+        <p class="hero__lead">SkyblockOverhaul (SBO) is a free Fabric mod. It reads your spade's particle trail, marks where the burrow should be, warps you to the closest hub spot and keeps track of everything you dig up.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://modrinth.com/mod/skyblock-overhaul">Download on Modrinth</a>
+          <a class="btn btn--secondary" href="#install">How to install</a>
+        </div>
+        <p class="hero__note">Free and open source. Needs Fabric API and Fabric Language Kotlin on Minecraft 26.2 or 26.3.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sections" data-trail-root>
+    <div class="trail" aria-hidden="true">
+      <div class="trail__rail">
+        <span class="trail__track"></span>
+        <span class="trail__line"></span>
+        <span class="trail__head"></span>
+      </div>
+    </div>
+
+    <section class="section section--mod" id="mod" aria-labelledby="mod-title" tabindex="-1">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="burrow" aria-hidden="true"></span>
+          <h2 class="section__title" id="mod-title">What the mod does</h2>
+          <p class="section__intro">Most of SBO is built for Diana's Mythological Ritual in the hub. Below is the mod's own interface, rebuilt for the web with the real settings and texts. Open it in game with <code>/sbo</code>.</p>
+        </div>
+
+        <div class="tour" data-tour>
+          <div class="tour__sticky">
+            <div class="tour__steps" role="group" aria-label="Demo screens">
+              <button class="tour__btn" type="button" data-kind="shot" data-shot="spade-guess" data-weight="0.5" aria-controls="tour-stage">Spade guess</button>
+              <button class="tour__btn" type="button" data-kind="shot" data-shot="burrows" data-weight="0.5" aria-controls="tour-stage">Burrows</button>
+              <button class="tour__btn" type="button" data-kind="shot" data-shot="warp" data-weight="0.5" aria-controls="tour-stage" hidden>Warps</button>
+              <button class="tour__btn" type="button" data-kind="shot" data-shot="rare-mob" data-weight="0.5" aria-controls="tour-stage" hidden>Rare mobs</button>
+              <button class="tour__btn" type="button" data-kind="gui" data-screen="hub" data-weight="0.7" aria-controls="tour-stage"><code>/sbo</code></button>
+              <button class="tour__btn" type="button" data-kind="gui" data-screen="settings" data-weight="1.4" aria-controls="tour-stage"><code>/sbo settings</code></button>
+              <button class="tour__btn" type="button" data-kind="gui" data-screen="events" data-weight="0.7" aria-controls="tour-stage"><code>/sboevents</code></button>
+            </div>
+            <div class="tour__progress" aria-hidden="true"><span class="tour__progress-fill"></span></div>
+            <div class="tour__captions">
+              <p class="tour__text">Use your spade and SBO reads the particle trail. A waypoint with a beacon beam marks where the burrow should be, and a line leads you there.</p>
+              <p class="tour__text">Burrows near you are marked as Start, Mob or Treasure with a beacon beam, and lines show the best order to dig them.</p>
+              <p class="tour__text" hidden>When warping is faster than flying, a title tells you, and the warp key takes you to the closest hub warp.</p>
+              <p class="tour__text" hidden>Inquisitors, Manticores, King Minos and Sphinxes glow, get a waypoint and are shared with your party.</p>
+              <p class="tour__text">Type /sbo in game to open the start screen. From there you reach the settings, the party finder, your Diana events, the guide, achievements and sounds.</p>
+              <p class="tour__text">Every feature can be turned on or off. Click a setting to see what it does and change its options, or search all 208 of them. You can use the window right here.</p>
+              <p class="tour__text">SBO keeps a tracker for every Diana event: playtime, profit, chimeras and rates per hour. The numbers here come from our test setup.</p>
+            </div>
+            <div class="tour__frame" id="tour-stage">
+              <!-- one img per shot step, hidden until shipped (spec section 9): -->
+              <img class="tour__shot" data-shot="spade-guess" src="/shots/spade-guess-1600.webp" srcset="/shots/spade-guess-960.webp 960w, /shots/spade-guess-1600.webp 1600w" sizes="(min-width: 1100px) 75vw, 100vw" width="1600" height="900" alt="SBO spade guess in the hub: particle trail, guess waypoint with beacon beam and guess line" loading="lazy" decoding="async" hidden>
+              <img class="tour__shot" data-shot="burrows" src="/shots/burrows-1600.webp" srcset="/shots/burrows-960.webp 960w, /shots/burrows-1600.webp 1600w" sizes="(min-width: 1100px) 75vw, 100vw" width="1600" height="900" alt="SBO burrow detection: start, mob and treasure burrows with lines in the best dig order, and the loot and mob trackers" loading="lazy" decoding="async" hidden>
+              <img class="tour__shot" data-shot="warp" src="/shots/warp-1600.webp" srcset="/shots/warp-960.webp 960w, /shots/warp-1600.webp 1600w" sizes="(min-width: 1100px) 75vw, 100vw" width="1600" height="900" alt="SBO warp title telling you that warping is faster than flying" loading="lazy" decoding="async" hidden>
+              <img class="tour__shot" data-shot="rare-mob" src="/shots/rare-mob-1600.webp" srcset="/shots/rare-mob-960.webp 960w, /shots/rare-mob-1600.webp 1600w" sizes="(min-width: 1100px) 75vw, 100vw" width="1600" height="900" alt="Minos Inquisitor highlighted by SBO with its waypoint and the mob info overlay" loading="lazy" decoding="async" hidden>
+              <div class="gui-fallback">
+                <dl>
+                  <dt>Burrows</dt><dd>Arrow guess, burrow detection that marks Start, Mob and Treasure burrows, chain end highlight, lines to the closest guess, the best dig order and beacon beams.</dd>
+                  <dt>Spade</dt><dd>Spade guess from the particle trail, Find Max Chains and titles that tell you when to use your spade.</dd>
+                  <dt>Warps</dt><dd>Warps to Castle, Wizard, Dark Auction, Stonks and more, grouping nearby burrows, warping by travel time and a warp title.</dd>
+                  <dt>Rare mobs</dt><dd>Share and receive Inquisitor, Manticore, King Minos and Sphinx coordinates, scan for rare mobs, highlights, lootshare display and message, low HP alerts and a Sphinx solver.</dd>
+                  <dt>Trackers</dt><dd>Loot, mob, Crown of Avarice, stats and magic find trackers with Bazaar and AH prices. Every event is saved in /sboevents.</dd>
+                  <dt>Drops</dt><dd>Drop announcer for chat, screen and party, custom drop messages and Medal clips.</dd>
+                  <dt>Party finder</dt><dd>/sbopf to join a party or create your own.</dd>
+                  <dt>Performance</dt><dd>A chunk cache that keeps the hub loaded.</dd>
+                </dl>
+              </div>
+              <section class="gui-stage" id="gui" aria-label="SBO window, interactive demo" data-theme="sbo-dark" hidden></section>
+            </div>
+            <p class="tour__shot-note" hidden>Recorded on a local practice server, since Diana isn't always running on Hypixel. Hub simulation: <a href="https://github.com/WindPre1/mythological-ritual-simulator">Mythological Ritual Simulator</a> by WindPre1.</p>
+            <p class="tour__note">Rebuilt in HTML from the mod's own interface code.</p>
+          </div>
+        </div>
+
+        <div class="install" id="install" tabindex="-1">
+          <div class="install__intro">
+            <h3 class="install__title">Install</h3>
+            <p>SBO runs on Fabric and needs two library mods next to it.</p>
+            <p class="install__note">Mod Menu is optional. The older ChatTriggers versions for Minecraft 1.8.9 are archived and no longer updated.</p>
+          </div>
+          <ol class="steps">
+            <li>Install Fabric Loader for Minecraft 26.2 or 26.3.</li>
+            <li>Put Fabric API and Fabric Language Kotlin in your mods folder.</li>
+            <li>Download SBO from <a href="https://modrinth.com/mod/skyblock-overhaul">Modrinth</a> or <a href="https://github.com/SkyblockOverhaul/SBO/releases">GitHub releases</a> and add it to the same folder.</li>
+            <li>Start the game, join Hypixel and type <code>/sbo</code> to open the settings.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--team" id="team" aria-labelledby="team-title" tabindex="-1">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="burrow" aria-hidden="true"></span>
+          <h2 class="section__title" id="team-title">Made by two players</h2>
+          <p class="section__intro">SkyblockOverhaul is made by two IT students who are mostly self-taught and play Hypixel SkyBlock themselves.</p>
+        </div>
+        <div class="team">
+          <div class="team__prose">
+            <p>SBO started as a ChatTriggers module for Minecraft 1.8.9. It has since been rewritten as a Fabric mod in Kotlin, and it now has its own SBO server that runs the party finder, cloud sync and the customizer.</p>
+            <dl class="history">
+              <dt>Then</dt>
+              <dd>ChatTriggers module for Minecraft 1.8.9, now archived.</dd>
+              <dt>Now</dt>
+              <dd>Fabric mod in Kotlin for Minecraft 26.2 and 26.3, licensed under Apache-2.0.</dd>
+            </dl>
+          </div>
+          <ul class="people">
+            <li class="person">
+              <img class="person__avatar" src="https://github.com/Saotzuri.png?size=160" width="80" height="80" alt="" loading="lazy" decoding="async">
+              <div>
+                <p class="person__name">D4rkSwift</p>
+                <a class="person__link" href="https://github.com/Saotzuri">github.com/Saotzuri</a>
+              </div>
+            </li>
+            <li class="person">
+              <img class="person__avatar" src="https://github.com/RolexDE.png?size=160" width="80" height="80" alt="" loading="lazy" decoding="async">
+              <div>
+                <p class="person__name">RolexDE</p>
+                <a class="person__link" href="https://github.com/RolexDE">github.com/RolexDE</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--source" id="source" aria-labelledby="source-title" tabindex="-1">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="burrow" aria-hidden="true"></span>
+          <h2 class="section__title" id="source-title">Open source</h2>
+          <p class="section__intro">The mod, its GUI library, our Maven repository and this website are all public on GitHub. The mod is licensed under Apache-2.0, and issues and pull requests are open to everyone.</p>
+          <p class="section__link"><a href="https://github.com/SkyblockOverhaul">All repositories on GitHub</a></p>
+        </div>
+        <div class="repos" data-repos>
+          <div class="repo-head" aria-hidden="true">
+            <span>Repository</span><span>Language</span><span>Stars</span><span>Last push</span>
+          </div>
+          <ul class="repo-list" data-repo-list="active" aria-busy="true">
+            <li class="repo repo--status">Loading repositories…</li>
+          </ul>
+          <div class="repos__archived" data-repo-archived hidden>
+            <h3 class="repos__archived-title">Archived</h3>
+            <p class="repos__archived-note">Read-only and no longer updated. Most are from the ChatTriggers version for Minecraft 1.8.9.</p>
+            <ul class="repo-list repo-list--archived" data-repo-list="archived"></ul>
+          </div>
+          <noscript><p class="repos__noscript">See all repositories on <a href="https://github.com/SkyblockOverhaul">GitHub</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--support" id="support" aria-labelledby="support-title" tabindex="-1">
+      <div class="wrap support">
+        <div class="support__main">
+          <div class="section__head">
+            <span class="burrow" aria-hidden="true"></span>
+            <h2 class="section__title" id="support-title">Support SBO</h2>
+            <p class="section__intro">SBO is free. If it saves you time during Diana, you can support development on Ko-fi or Patreon.</p>
+          </div>
+          <p class="support__perk">Supporters get perks in the SBO customizer, which you open in game with <code>/sbocustomizer</code>.</p>
+          <div class="support__actions">
+            <a class="btn btn--primary" href="https://ko-fi.com/skyblock_overhaul">Support on Ko-fi</a>
+            <a class="btn btn--primary" href="https://www.patreon.com/Skyblock_Overhaul">Join on Patreon</a>
+          </div>
+        </div>
+        <ul class="help">
+          <li class="help__item">
+            <h3 class="help__title">Need help?</h3>
+            <p class="help__text">Ask questions, report bugs and suggest features in the Discord.</p>
+            <a class="help__link" href="https://discord.gg/QvM6b9jsJD">Join the Discord</a>
+          </li>
+          <li class="help__item">
+            <h3 class="help__title">Want to read the code?</h3>
+            <p class="help__text">The mod's source is on GitHub.</p>
+            <a class="help__link" href="https://github.com/SkyblockOverhaul/SBO">SkyblockOverhaul/SBO</a>
+          </li>
+          <li class="help__item">
+            <h3 class="help__title">Email</h3>
+            <p class="help__text">For anything else, write to us.</p>
+            <a class="help__link" href="mailto:skyblockoverhaul@gmail.com">skyblockoverhaul@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <a class="site-footer__brand" href="#top">
+      <img src="/mark-96.png" width="28" height="28" alt="" loading="lazy" decoding="async">
+      <span>SkyblockOverhaul</span>
+    </a>
+    <ul class="site-footer__links">
+      <li><a href="https://modrinth.com/mod/skyblock-overhaul">Modrinth</a></li>
+      <li><a href="https://github.com/SkyblockOverhaul">GitHub</a></li>
+      <li><a href="https://discord.gg/QvM6b9jsJD">Discord</a></li>
+      <li><a href="https://ko-fi.com/skyblock_overhaul">Ko-fi</a></li>
+      <li><a href="https://www.patreon.com/Skyblock_Overhaul">Patreon</a></li>
+      <li><a href="mailto:skyblockoverhaul@gmail.com">Email</a></li>
+    </ul>
+    <p class="site-footer__legal">Not affiliated with Hypixel or Mojang. The mod is licensed under Apache-2.0.</p>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
 </html>
