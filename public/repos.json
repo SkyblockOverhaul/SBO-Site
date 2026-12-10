@@ -1,0 +1,72 @@
+[
+  {
+    "name": "SBO",
+    "description": "Fabric Mod for Hypixel skyblocks's Diana Event",
+    "html_url": "https://github.com/SkyblockOverhaul/SBO",
+    "language": "Kotlin",
+    "stargazers_count": 19,
+    "pushed_at": "2026-12-10T15:26:35Z",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "maven",
+    "description": "Maven repository for SkyblockOverhaul libraries (served via GitHub Pages)",
+    "html_url": "https://github.com/SkyblockOverhaul/maven",
+    "language": "HTML",
+    "stargazers_count": 1,
+    "pushed_at": "2026-12-10T15:02:44Z",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "SBO-GuiLib",
+    "description": "Tailored Guilib for SBO coded together with Opus5.5(AI)",
+    "html_url": "https://github.com/SkyblockOverhaul/SBO-GuiLib",
+    "language": "Kotlin",
+    "stargazers_count": 1,
+    "pushed_at": "2026-12-10T15:00:04Z",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "SBOPF-CT",
+    "description": "SBOPF is a sub module of SBO wich adds an ingame party finder for Diana",
+    "html_url": "https://github.com/SkyblockOverhaul/SBOPF-CT",
+    "language": "JavaScript",
+    "stargazers_count": 4,
+    "pushed_at": "2025-10-14T10:06:33Z",
+    "archived": true,
+    "fork": false
+  },
+  {
+    "name": "SBO-CT",
+    "description": "ChattriggersModule 1.8.9",
+    "html_url": "https://github.com/SkyblockOverhaul/SBO-CT",
+    "language": "JavaScript",
+    "stargazers_count": 8,
+    "pushed_at": "2025-10-14T10:06:03Z",
+    "archived": true,
+    "fork": false
+  },
+  {
+    "name": "SBO-Site",
+    "description": null,
+    "html_url": "https://github.com/SkyblockOverhaul/SBO-Site",
+    "language": "JavaScript",
+    "stargazers_count": 1,
+    "pushed_at": "2025-09-22T07:29:32Z",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "SBOSOCKET",
+    "description": "SBOSOCKET is a module that enables sending and receiving data from the SBO API server. It is designed exclusively for other SBO modules!",
+    "html_url": "https://github.com/SkyblockOverhaul/SBOSOCKET",
+    "language": "JavaScript",
+    "stargazers_count": 1,
+    "pushed_at": "2025-05-03T14:16:01Z",
+    "archived": true,
+    "fork": false
+  }
+]
